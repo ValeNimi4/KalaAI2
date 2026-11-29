@@ -9,6 +9,7 @@
  #viip {background-color: black; color: white; font-family: monospace; border-color: white}
  .saada {background-color: lightgreen; color: black; transition: background-color 1s, color 2s; font-family: monospace}
  .saada:hover {background-color: darkblue; color: white;}
+ .kysimus {background-color: darkblue; padding: 5px; border: none; border-radius: 5px; margin: 5px; text-align: right; float: right}
  </style>
 </head>
 <body>
@@ -32,7 +33,7 @@ document.querySelector("form").addEventListener("submit", (event) => {
  var a = 0
  var vasta = async (viip) => {
  mull = [];
- suhtlus.innerHTML += "<br>" + viip + "<br>"
+ suhtlus.innerHTML += '<br><div class="kysimus">' + viip + "</div><br>"
  a = Math.floor(Math.random() * 1000);
  if (a==0) {suhtlus.innerHTML += "<i> Oooo, KalaAI ei vastanud sulle. Tõeneaosus et KalaAI Su küsimusele ei vasta on 0,1% küsimuse kohta.</i>"}
  for (var i = 0; i < a; i++) {
