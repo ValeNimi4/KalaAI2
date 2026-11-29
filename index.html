@@ -38,6 +38,7 @@ document.querySelector("form").addEventListener("submit", (event) => {
  var a = 0
  var muudapilti = async () => {await maga(1000); document.querySelector("#logo").src = "KalaAI-valge.svg";};
  var vasta = async (viip) => {
+  document.querySelector("#viip").value = "";
  mull = [];
  suhtlus.innerHTML += '<br><div class="kysimus">' + viip + "</div><br>"
  a = Math.floor(Math.random() * 1000);
@@ -46,8 +47,7 @@ document.querySelector("form").addEventListener("submit", (event) => {
   if (Math.floor(Math.random() * 2) == 1) {
    suhtlus.innerHTML += "<b>mull </b>";} else {suhtlus.innerHTML += "<b>sulps </b>";}
    await maga(10)}
- suhtlus.innerHTML += '<img class="emoji" src="emoji/'+emojid[Math.floor(Math.random() * 6)]+'.svg" height=10>';
- document.querySelector("#viip").value = "";}
+ suhtlus.innerHTML += '<img class="emoji" src="emoji/'+emojid[Math.floor(Math.random() * 6)]+'.svg" height=10>';}
  const param = new URLSearchParams(window.location.search);
  var start = async () => {await muudapilti();
  vasta(param.get("viip"))}
