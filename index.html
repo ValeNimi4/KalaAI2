@@ -5,14 +5,16 @@
  <title>KalaAI</title>
  <style>
  @keyframes logo {from {transform: rotate(720deg); height: 0px;} to {transform: rotate(0deg); height: 50px}}
+ @keyframes emoji {0% {height: 0px} 75% {height: 30px;} 100% {height: 10px;}}
  body {padding: 10px; color: white; background-color: black; font-family: monospace;}
- img:hover{transform: rotate(720deg); height: 30px;}
+ logo:hover{transform: rotate(1080deg); height: 30px;}
  #viip {background-color: black; color: white; font-family: monospace; border-color: white}
  .saada {background-color: lightgreen; color: black; transition: background-color 1s, color 2s; font-family: monospace}
  .saada:hover {background-color: darkblue; color: white;}
  .kysimus {background-color: darkblue; padding: 5px; border: none; border-radius: 5px; margin: 5px; text-align: right; float: right}
- img {transition: height 1.5s, transform 1.5s}
+ img {transition: height 1.5s, transform 3s}
  #logo {animation: logo 1.5s linear 0s 1;}
+ .emoji {animation: emoji 1.5s linear 0s 1;}
  </style>
 </head>
 <body>
@@ -43,7 +45,7 @@ document.querySelector("form").addEventListener("submit", (event) => {
   if (Math.floor(Math.random() * 2) == 1) {
    suhtlus.innerHTML += "<b>mull </b>";} else {suhtlus.innerHTML += "<b>sulps </b>";}
    await maga(10)}
- suhtlus.innerHTML += '<img src="emoji/'+emojid[Math.floor(Math.random() * 6)]+'.svg" height=10>';
+ suhtlus.innerHTML += '<img class="emoji" src="emoji/'+emojid[Math.floor(Math.random() * 6)]+'.svg" height=10>';
  document.querySelector("#viip").value = "";}
  const param = new URLSearchParams(window.location.search);
  vasta(param.get("viip"))
