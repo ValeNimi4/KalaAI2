@@ -49,7 +49,7 @@ document.querySelector("form").addEventListener("submit", (event) => {
  suhtlus.innerHTML += '<img class="emoji" src="emoji/'+emojid[Math.floor(Math.random() * 6)]+'.svg" height=10>';
  document.querySelector("#viip").value = "";}
  const param = new URLSearchParams(window.location.search);
- var start = async () => {await muudapilti());
+ var start = async () => {await muudapilti();
  vasta(param.get("viip"))}
  start()
  </script>
